@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="267" viewBox="0 0 840 267">
+<title>Wire cost per scheduled wake</title><desc>128 B MTU · IID 10% · 48 paired trajectories of 32 scheduled wakes</desc>
+<rect width="840" height="267" fill="#f4f6f3"/>
+<text x="32" y="40" font-family="sans-serif" font-size="23" font-weight="bold" fill="#122724">Wire cost per scheduled wake</text>
+<text x="32" y="64" font-family="sans-serif" font-size="14" fill="#395752">128 B MTU · IID 10% · 48 paired trajectories of 32 scheduled wakes</text>
+<text x="32" y="110" font-family="sans-serif" font-size="14" fill="#122724">fresh</text>
+<rect x="250" y="95" width="400.000" height="20" fill="#486d62"/>
+<text x="660.000" y="110" font-family="sans-serif" font-size="13" fill="#122724">3383.7 B/wake</text>
+<text x="32" y="141" font-family="sans-serif" font-size="14" fill="#122724">wide</text>
+<rect x="250" y="126" width="23.254" height="20" fill="#6789a0"/>
+<text x="283.254" y="141" font-family="sans-serif" font-size="13" fill="#122724">196.7 B/wake</text>
+<text x="32" y="172" font-family="sans-serif" font-size="14" fill="#122724">compact</text>
+<rect x="250" y="157" width="18.794" height="20" fill="#98734c"/>
+<text x="278.794" y="172" font-family="sans-serif" font-size="13" fill="#122724">159.0 B/wake</text>
+<text x="32" y="203" font-family="sans-serif" font-size="14" fill="#122724">coded resume</text>
+<rect x="250" y="188" width="20.485" height="20" fill="#167465"/>
+<text x="280.485" y="203" font-family="sans-serif" font-size="13" fill="#122724">173.3 B/wake</text>
+<text x="32" y="234" font-family="sans-serif" font-size="14" fill="#122724">compact8</text>
+<rect x="250" y="219" width="55.494" height="20" fill="#746c96"/>
+<text x="315.494" y="234" font-family="sans-serif" font-size="13" fill="#122724">469.4 B/wake</text>
+</svg>

@@ -1,0 +1,799 @@
+[
+  {
+    "mtu": 64,
+    "regimes": [
+      "iid30",
+      "iid30_bitmap"
+    ],
+    "deadline": 192,
+    "points": {
+      "retained": [
+        0.9765625,
+        0.4375,
+        9330.609375
+      ],
+      "xor": [
+        0.9921875,
+        0.8046875,
+        8909.01171875
+      ],
+      "fixed": [
+        0.984375,
+        0.84375,
+        8765.87109375
+      ],
+      "rateless": [
+        0.9609375,
+        0.9921875,
+        7777.28515625
+      ]
+    },
+    "support_margin": 0.0625,
+    "mean_simultaneous_ci": [
+      0.009309351323144609,
+      0.11569064867685538
+    ],
+    "paired_mean_by_comparator": {
+      "retained": [
+        0.26953125,
+        0.1966379692962117,
+        0.3424245307037883
+      ],
+      "xor": [
+        0.078125,
+        0.02084377775123434,
+        0.13540622224876567
+      ],
+      "fixed": [
+        0.0625,
+        0.009309351323144609,
+        0.11569064867685538
+      ]
+    },
+    "bootstrap_draws": 999,
+    "support_ci": [
+      0.02734375,
+      0.08984375
+    ],
+    "success_floor_each_regime": 0.9,
+    "best_feasible_cost_and_weights": null,
+    "cost_gain": null,
+    "joint_feasible_bootstrap_draws": 27,
+    "conditional_cost_ci": [
+      844.27734375,
+      1096.1765625000007
+    ]
+  },
+  {
+    "mtu": 64,
+    "regimes": [
+      "iid30",
+      "iid30_bitmap"
+    ],
+    "deadline": 256,
+    "points": {
+      "retained": [
+        0.9765625,
+        0.984375,
+        9330.609375
+      ],
+      "xor": [
+        0.9921875,
+        0.9921875,
+        8909.01171875
+      ],
+      "fixed": [
+        0.984375,
+        0.96875,
+        8765.87109375
+      ],
+      "rateless": [
+        0.9609375,
+        0.9921875,
+        7777.28515625
+      ]
+    },
+    "support_margin": -0.015625,
+    "mean_simultaneous_ci": [
+      -0.04030441651156728,
+      0.009054416511567277
+    ],
+    "paired_mean_by_comparator": {
+      "retained": [
+        -0.00390625,
+        -0.03191827326772428,
+        0.024105773267724277
+      ],
+      "xor": [
+        -0.015625,
+        -0.04030441651156728,
+        0.009054416511567277
+      ],
+      "fixed": [
+        0.0,
+        -0.030709635331953273,
+        0.030709635331953273
+      ]
+    },
+    "bootstrap_draws": 999,
+    "support_ci": [
+      -0.03125,
+      -0.00390625
+    ],
+    "success_floor_each_regime": 0.9,
+    "best_feasible_cost_and_weights": [
+      8765.87109375,
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "cost_gain": 988.5859375,
+    "joint_feasible_bootstrap_draws": 997,
+    "conditional_cost_ci": [
+      877.33984375,
+      1111.98046875
+    ]
+  },
+  {
+    "mtu": 64,
+    "regimes": [
+      "ge30_long",
+      "ge30_long_bitmap"
+    ],
+    "deadline": 192,
+    "points": {
+      "retained": [
+        0.65625,
+        0.46875,
+        7292.41015625
+      ],
+      "xor": [
+        0.6484375,
+        0.5390625,
+        7086.02734375
+      ],
+      "fixed": [
+        0.6796875,
+        0.4765625,
+        6925.109375
+      ],
+      "rateless": [
+        0.65625,
+        0.6640625,
+        6500.26171875
+      ]
+    },
+    "support_margin": 0.06640625,
+    "mean_simultaneous_ci": [
+      -0.017454287350826173,
+      0.15026678735082616
+    ],
+    "paired_mean_by_comparator": {
+      "retained": [
+        0.09765625,
+        0.018248247175094504,
+        0.1770642528249055
+      ],
+      "xor": [
+        0.06640625,
+        -0.017454287350826173,
+        0.15026678735082616
+      ],
+      "fixed": [
+        0.08203125,
+        0.003181918975209877,
+        0.16088058102479014
+      ]
+    },
+    "bootstrap_draws": 999,
+    "support_ci": [
+      0.015625,
+      0.10546875
+    ],
+    "success_floor_each_regime": 0.9,
+    "best_feasible_cost_and_weights": null,
+    "cost_gain": null,
+    "joint_feasible_bootstrap_draws": 0,
+    "conditional_cost_ci": null
+  },
+  {
+    "mtu": 64,
+    "regimes": [
+      "ge30_long",
+      "ge30_long_bitmap"
+    ],
+    "deadline": 256,
+    "points": {
+      "retained": [
+        0.7109375,
+        0.7109375,
+        7292.41015625
+      ],
+      "xor": [
+        0.6953125,
+        0.7265625,
+        7086.02734375
+      ],
+      "fixed": [
+        0.7265625,
+        0.6171875,
+        6925.109375
+      ],
+      "rateless": [
+        0.7109375,
+        0.703125,
+        6500.26171875
+      ]
+    },
+    "support_margin": -0.00390625,
+    "mean_simultaneous_ci": [
+      -0.08611041186719517,
+      0.06359930722633313
+    ],
+    "paired_mean_by_comparator": {
+      "retained": [
+        -0.00390625,
+        -0.07141180722633313,
+        0.06359930722633313
+      ],
+      "xor": [
+        -0.00390625,
+        -0.08611041186719517,
+        0.07829791186719517
+      ],
+      "fixed": [
+        0.03515625,
+        -0.05021357889632408,
+        0.12052607889632408
+      ]
+    },
+    "bootstrap_draws": 999,
+    "support_ci": [
+      -0.0546875,
+      0.02734375
+    ],
+    "success_floor_each_regime": 0.9,
+    "best_feasible_cost_and_weights": null,
+    "cost_gain": null,
+    "joint_feasible_bootstrap_draws": 0,
+    "conditional_cost_ci": null
+  },
+  {
+    "mtu": 128,
+    "regimes": [
+      "iid30",
+      "iid30_bitmap"
+    ],
+    "deadline": 192,
+    "points": {
+      "retained": [
+        0.9921875,
+        0.984375,
+        6777.1484375
+      ],
+      "xor": [
+        0.984375,
+        0.9921875,
+        6143.9375
+      ],
+      "fixed": [
+        0.9921875,
+        0.984375,
+        6283.75
+      ],
+      "rateless": [
+        0.9921875,
+        0.9765625,
+        6364.6015625
+      ]
+    },
+    "support_margin": -0.00390625,
+    "mean_simultaneous_ci": [
+      -0.02559294823058231,
+      0.01778044823058231
+    ],
+    "paired_mean_by_comparator": {
+      "retained": [
+        -0.00390625,
+        -0.02559294823058231,
+        0.01778044823058231
+      ],
+      "xor": [
+        -0.00390625,
+        -0.02559294823058231,
+        0.01778044823058231
+      ],
+      "fixed": [
+        -0.00390625,
+        -0.02559294823058231,
+        0.01778044823058231
+      ]
+    },
+    "bootstrap_draws": 999,
+    "support_ci": [
+      -0.01953125,
+      0.00390625
+    ],
+    "success_floor_each_regime": 0.9,
+    "best_feasible_cost_and_weights": [
+      6143.9375,
+      [
+        0.0,
+        1.0,
+        0.0
+      ]
+    ],
+    "cost_gain": -220.6640625,
+    "joint_feasible_bootstrap_draws": 999,
+    "conditional_cost_ci": [
+      -458.328125,
+      -11.54296875
+    ]
+  },
+  {
+    "mtu": 128,
+    "regimes": [
+      "iid30",
+      "iid30_bitmap"
+    ],
+    "deadline": 256,
+    "points": {
+      "retained": [
+        0.9921875,
+        0.984375,
+        6777.1484375
+      ],
+      "xor": [
+        0.984375,
+        0.9921875,
+        6143.9375
+      ],
+      "fixed": [
+        0.9921875,
+        0.984375,
+        6283.75
+      ],
+      "rateless": [
+        0.9921875,
+        0.9765625,
+        6364.6015625
+      ]
+    },
+    "support_margin": -0.00390625,
+    "mean_simultaneous_ci": [
+      -0.02559294823058231,
+      0.01778044823058231
+    ],
+    "paired_mean_by_comparator": {
+      "retained": [
+        -0.00390625,
+        -0.02559294823058231,
+        0.01778044823058231
+      ],
+      "xor": [
+        -0.00390625,
+        -0.02559294823058231,
+        0.01778044823058231
+      ],
+      "fixed": [
+        -0.00390625,
+        -0.02559294823058231,
+        0.01778044823058231
+      ]
+    },
+    "bootstrap_draws": 999,
+    "support_ci": [
+      -0.01953125,
+      0.00390625
+    ],
+    "success_floor_each_regime": 0.9,
+    "best_feasible_cost_and_weights": [
+      6143.9375,
+      [
+        0.0,
+        1.0,
+        0.0
+      ]
+    ],
+    "cost_gain": -220.6640625,
+    "joint_feasible_bootstrap_draws": 999,
+    "conditional_cost_ci": [
+      -458.328125,
+      -11.54296875
+    ]
+  },
+  {
+    "mtu": 128,
+    "regimes": [
+      "ge30_long",
+      "ge30_long_bitmap"
+    ],
+    "deadline": 192,
+    "points": {
+      "retained": [
+        0.75,
+        0.7265625,
+        4577.265625
+      ],
+      "xor": [
+        0.7734375,
+        0.734375,
+        4572.89453125
+      ],
+      "fixed": [
+        0.7890625,
+        0.7578125,
+        4646.05859375
+      ],
+      "rateless": [
+        0.734375,
+        0.6875,
+        4595.91796875
+      ]
+    },
+    "support_margin": -0.0625,
+    "mean_simultaneous_ci": [
+      -0.13772293675023142,
+      0.012722936750231423
+    ],
+    "paired_mean_by_comparator": {
+      "retained": [
+        -0.02734375,
+        -0.07187658182991416,
+        0.017189081829914167
+      ],
+      "xor": [
+        -0.04296875,
+        -0.113950190357885,
+        0.028012690357885006
+      ],
+      "fixed": [
+        -0.0625,
+        -0.13772293675023142,
+        0.012722936750231423
+      ]
+    },
+    "bootstrap_draws": 999,
+    "support_ci": [
+      -0.10546875,
+      -0.015625
+    ],
+    "success_floor_each_regime": 0.9,
+    "best_feasible_cost_and_weights": null,
+    "cost_gain": null,
+    "joint_feasible_bootstrap_draws": 0,
+    "conditional_cost_ci": null
+  },
+  {
+    "mtu": 128,
+    "regimes": [
+      "ge30_long",
+      "ge30_long_bitmap"
+    ],
+    "deadline": 256,
+    "points": {
+      "retained": [
+        0.75,
+        0.7265625,
+        4577.265625
+      ],
+      "xor": [
+        0.7734375,
+        0.734375,
+        4572.89453125
+      ],
+      "fixed": [
+        0.7890625,
+        0.7578125,
+        4646.05859375
+      ],
+      "rateless": [
+        0.734375,
+        0.6875,
+        4595.91796875
+      ]
+    },
+    "support_margin": -0.0625,
+    "mean_simultaneous_ci": [
+      -0.13772293675023142,
+      0.012722936750231423
+    ],
+    "paired_mean_by_comparator": {
+      "retained": [
+        -0.02734375,
+        -0.07187658182991416,
+        0.017189081829914167
+      ],
+      "xor": [
+        -0.04296875,
+        -0.113950190357885,
+        0.028012690357885006
+      ],
+      "fixed": [
+        -0.0625,
+        -0.13772293675023142,
+        0.012722936750231423
+      ]
+    },
+    "bootstrap_draws": 999,
+    "support_ci": [
+      -0.10546875,
+      -0.015625
+    ],
+    "success_floor_each_regime": 0.9,
+    "best_feasible_cost_and_weights": null,
+    "cost_gain": null,
+    "joint_feasible_bootstrap_draws": 0,
+    "conditional_cost_ci": null
+  },
+  {
+    "mtu": 256,
+    "regimes": [
+      "iid30",
+      "iid30_bitmap"
+    ],
+    "deadline": 192,
+    "points": {
+      "retained": [
+        0.984375,
+        0.984375,
+        5280.484375
+      ],
+      "xor": [
+        0.984375,
+        0.984375,
+        4842.046875
+      ],
+      "fixed": [
+        0.9765625,
+        0.984375,
+        5546.421875
+      ],
+      "rateless": [
+        0.9921875,
+        0.96875,
+        7088.59375
+      ]
+    },
+    "support_margin": -0.00390625,
+    "mean_simultaneous_ci": [
+      -0.03191827326772428,
+      0.024105773267724277
+    ],
+    "paired_mean_by_comparator": {
+      "retained": [
+        -0.00390625,
+        -0.03191827326772428,
+        0.024105773267724277
+      ],
+      "xor": [
+        -0.00390625,
+        -0.03191827326772428,
+        0.024105773267724277
+      ],
+      "fixed": [
+        0.0,
+        -0.030709635331953273,
+        0.030709635331953273
+      ]
+    },
+    "bootstrap_draws": 999,
+    "support_ci": [
+      -0.0234375,
+      0.0078125
+    ],
+    "success_floor_each_regime": 0.9,
+    "best_feasible_cost_and_weights": [
+      4842.046875,
+      [
+        0.0,
+        1.0,
+        0.0
+      ]
+    ],
+    "cost_gain": -2246.546875,
+    "joint_feasible_bootstrap_draws": 999,
+    "conditional_cost_ci": [
+      -2556.6875,
+      -1939.765625
+    ]
+  },
+  {
+    "mtu": 256,
+    "regimes": [
+      "iid30",
+      "iid30_bitmap"
+    ],
+    "deadline": 256,
+    "points": {
+      "retained": [
+        0.984375,
+        0.984375,
+        5280.484375
+      ],
+      "xor": [
+        0.984375,
+        0.984375,
+        4842.046875
+      ],
+      "fixed": [
+        0.9765625,
+        0.984375,
+        5546.421875
+      ],
+      "rateless": [
+        0.9921875,
+        0.96875,
+        7088.59375
+      ]
+    },
+    "support_margin": -0.00390625,
+    "mean_simultaneous_ci": [
+      -0.03191827326772428,
+      0.024105773267724277
+    ],
+    "paired_mean_by_comparator": {
+      "retained": [
+        -0.00390625,
+        -0.03191827326772428,
+        0.024105773267724277
+      ],
+      "xor": [
+        -0.00390625,
+        -0.03191827326772428,
+        0.024105773267724277
+      ],
+      "fixed": [
+        0.0,
+        -0.030709635331953273,
+        0.030709635331953273
+      ]
+    },
+    "bootstrap_draws": 999,
+    "support_ci": [
+      -0.0234375,
+      0.0078125
+    ],
+    "success_floor_each_regime": 0.9,
+    "best_feasible_cost_and_weights": [
+      4842.046875,
+      [
+        0.0,
+        1.0,
+        0.0
+      ]
+    ],
+    "cost_gain": -2246.546875,
+    "joint_feasible_bootstrap_draws": 999,
+    "conditional_cost_ci": [
+      -2556.6875,
+      -1939.765625
+    ]
+  },
+  {
+    "mtu": 256,
+    "regimes": [
+      "ge30_long",
+      "ge30_long_bitmap"
+    ],
+    "deadline": 192,
+    "points": {
+      "retained": [
+        0.7578125,
+        0.7421875,
+        3566.390625
+      ],
+      "xor": [
+        0.7578125,
+        0.75,
+        3456.90625
+      ],
+      "fixed": [
+        0.7421875,
+        0.7421875,
+        3658.28125
+      ],
+      "rateless": [
+        0.7421875,
+        0.734375,
+        4119.65625
+      ]
+    },
+    "support_margin": -0.015625,
+    "mean_simultaneous_ci": [
+      -0.07426217853048592,
+      0.03672350961756918
+    ],
+    "paired_mean_by_comparator": {
+      "retained": [
+        -0.01171875,
+        -0.06016100961756918,
+        0.03672350961756918
+      ],
+      "xor": [
+        -0.015625,
+        -0.07426217853048592,
+        0.04301217853048591
+      ],
+      "fixed": [
+        -0.00390625,
+        -0.05854321019547406,
+        0.05073071019547406
+      ]
+    },
+    "bootstrap_draws": 999,
+    "support_ci": [
+      -0.05078125,
+      0.0078125
+    ],
+    "success_floor_each_regime": 0.9,
+    "best_feasible_cost_and_weights": null,
+    "cost_gain": null,
+    "joint_feasible_bootstrap_draws": 0,
+    "conditional_cost_ci": null
+  },
+  {
+    "mtu": 256,
+    "regimes": [
+      "ge30_long",
+      "ge30_long_bitmap"
+    ],
+    "deadline": 256,
+    "points": {
+      "retained": [
+        0.7578125,
+        0.7421875,
+        3566.390625
+      ],
+      "xor": [
+        0.7578125,
+        0.75,
+        3456.90625
+      ],
+      "fixed": [
+        0.7421875,
+        0.7421875,
+        3658.28125
+      ],
+      "rateless": [
+        0.7421875,
+        0.734375,
+        4119.65625
+      ]
+    },
+    "support_margin": -0.015625,
+    "mean_simultaneous_ci": [
+      -0.07426217853048592,
+      0.03672350961756918
+    ],
+    "paired_mean_by_comparator": {
+      "retained": [
+        -0.01171875,
+        -0.06016100961756918,
+        0.03672350961756918
+      ],
+      "xor": [
+        -0.015625,
+        -0.07426217853048592,
+        0.04301217853048591
+      ],
+      "fixed": [
+        -0.00390625,
+        -0.05854321019547406,
+        0.05073071019547406
+      ]
+    },
+    "bootstrap_draws": 999,
+    "support_ci": [
+      -0.05078125,
+      0.0078125
+    ],
+    "success_floor_each_regime": 0.9,
+    "best_feasible_cost_and_weights": null,
+    "cost_gain": null,
+    "joint_feasible_bootstrap_draws": 0,
+    "conditional_cost_ci": null
+  }
+]

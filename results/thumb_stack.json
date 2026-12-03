@@ -1,0 +1,253 @@
+{
+  "target": "thumbv6m-none-eabi",
+  "compiler": "rustc 1.98.0 (88d9e12ae 2026-08-18)",
+  "codegen_flags": [
+    "-Copt-level=3",
+    "-Ccodegen-units=1",
+    "-Cpanic=abort"
+  ],
+  "sysroot": "Offline codegen using core reconstructed from the matching rustc 1.98.0 rustdoc source, with unused unstable core::io omitted, empty doc includes and metadata-only compiler_builtins. No final firmware link or board run.",
+  "method": "Sum .save and .pad along the longest direct application call path. External callee frames, interrupt stack, device startup and caller-owned buffers are excluded. The result is a static frame subtotal, not a hardware high-water measurement.",
+  "entries": {
+    "ML-KEM keygen": {
+      "frame_bytes": 1744,
+      "path_subtotal_bytes": 2632,
+      "path": [
+        {
+          "symbol": "_RNvNtCsPgWOfPLAv0_13pq_slipstream5mlkem6keygen",
+          "frame_bytes": 1744
+        },
+        {
+          "symbol": "_RNvNtCsPgWOfPLAv0_13pq_slipstream5mlkem17sample_ntt_vector",
+          "frame_bytes": 128
+        },
+        {
+          "symbol": "_RNvNtCsPgWOfPLAv0_13pq_slipstream5mlkem9add_noise",
+          "frame_bytes": 288
+        },
+        {
+          "symbol": "_RNvMNtNtCsPgWOfPLAv0_13pq_slipstream5mlkem6keccakNtB2_6Sponge6absorb",
+          "frame_bytes": 48
+        },
+        {
+          "symbol": "_RNvNtNtCsPgWOfPLAv0_13pq_slipstream5mlkem6keccak7permute",
+          "frame_bytes": 424
+        }
+      ]
+    },
+    "ML-KEM encaps": {
+      "frame_bytes": 136,
+      "path_subtotal_bytes": 2672,
+      "path": [
+        {
+          "symbol": "_RNvNtCsPgWOfPLAv0_13pq_slipstream5mlkem6encaps",
+          "frame_bytes": 136
+        },
+        {
+          "symbol": "_RNvNtCsPgWOfPLAv0_13pq_slipstream5mlkem7encrypt",
+          "frame_bytes": 1648
+        },
+        {
+          "symbol": "_RNvNtCsPgWOfPLAv0_13pq_slipstream5mlkem17sample_ntt_vector",
+          "frame_bytes": 128
+        },
+        {
+          "symbol": "_RNvNtCsPgWOfPLAv0_13pq_slipstream5mlkem9add_noise",
+          "frame_bytes": 288
+        },
+        {
+          "symbol": "_RNvMNtNtCsPgWOfPLAv0_13pq_slipstream5mlkem6keccakNtB2_6Sponge6absorb",
+          "frame_bytes": 48
+        },
+        {
+          "symbol": "_RNvNtNtCsPgWOfPLAv0_13pq_slipstream5mlkem6keccak7permute",
+          "frame_bytes": 424
+        }
+      ]
+    },
+    "ML-KEM decaps": {
+      "frame_bytes": 384,
+      "path_subtotal_bytes": 2920,
+      "path": [
+        {
+          "symbol": "_RNvNtCsPgWOfPLAv0_13pq_slipstream5mlkem6decaps",
+          "frame_bytes": 384
+        },
+        {
+          "symbol": "_RNvNtCsPgWOfPLAv0_13pq_slipstream5mlkem7encrypt",
+          "frame_bytes": 1648
+        },
+        {
+          "symbol": "_RNvNtCsPgWOfPLAv0_13pq_slipstream5mlkem17sample_ntt_vector",
+          "frame_bytes": 128
+        },
+        {
+          "symbol": "_RNvNtCsPgWOfPLAv0_13pq_slipstream5mlkem9add_noise",
+          "frame_bytes": 288
+        },
+        {
+          "symbol": "_RNvMNtNtCsPgWOfPLAv0_13pq_slipstream5mlkem6keccakNtB2_6Sponge6absorb",
+          "frame_bytes": 48
+        },
+        {
+          "symbol": "_RNvNtNtCsPgWOfPLAv0_13pq_slipstream5mlkem6keccak7permute",
+          "frame_bytes": 424
+        }
+      ]
+    },
+    "Client::ready": {
+      "frame_bytes": 112,
+      "path_subtotal_bytes": 2744,
+      "path": [
+        {
+          "symbol": "_RNvMNtCsPgWOfPLAv0_13pq_slipstream9handshakeNtB2_6Client5ready",
+          "frame_bytes": 112
+        },
+        {
+          "symbol": "_RNvNtCsPgWOfPLAv0_13pq_slipstream5mlkem6keygen",
+          "frame_bytes": 1744
+        },
+        {
+          "symbol": "_RNvNtCsPgWOfPLAv0_13pq_slipstream5mlkem17sample_ntt_vector",
+          "frame_bytes": 128
+        },
+        {
+          "symbol": "_RNvNtCsPgWOfPLAv0_13pq_slipstream5mlkem9add_noise",
+          "frame_bytes": 288
+        },
+        {
+          "symbol": "_RNvMNtNtCsPgWOfPLAv0_13pq_slipstream5mlkem6keccakNtB2_6Sponge6absorb",
+          "frame_bytes": 48
+        },
+        {
+          "symbol": "_RNvNtNtCsPgWOfPLAv0_13pq_slipstream5mlkem6keccak7permute",
+          "frame_bytes": 424
+        }
+      ]
+    },
+    "Client::accept_reply": {
+      "frame_bytes": 320,
+      "path_subtotal_bytes": 3240,
+      "path": [
+        {
+          "symbol": "_RNvMNtCsPgWOfPLAv0_13pq_slipstream9handshakeNtB2_6Client12accept_reply",
+          "frame_bytes": 320
+        },
+        {
+          "symbol": "_RNvNtCsPgWOfPLAv0_13pq_slipstream5mlkem6decaps",
+          "frame_bytes": 384
+        },
+        {
+          "symbol": "_RNvNtCsPgWOfPLAv0_13pq_slipstream5mlkem7encrypt",
+          "frame_bytes": 1648
+        },
+        {
+          "symbol": "_RNvNtCsPgWOfPLAv0_13pq_slipstream5mlkem17sample_ntt_vector",
+          "frame_bytes": 128
+        },
+        {
+          "symbol": "_RNvNtCsPgWOfPLAv0_13pq_slipstream5mlkem9add_noise",
+          "frame_bytes": 288
+        },
+        {
+          "symbol": "_RNvMNtNtCsPgWOfPLAv0_13pq_slipstream5mlkem6keccakNtB2_6Sponge6absorb",
+          "frame_bytes": 48
+        },
+        {
+          "symbol": "_RNvNtNtCsPgWOfPLAv0_13pq_slipstream5mlkem6keccak7permute",
+          "frame_bytes": 424
+        }
+      ]
+    },
+    "Server::accept_offer": {
+      "frame_bytes": 368,
+      "path_subtotal_bytes": 3040,
+      "path": [
+        {
+          "symbol": "_RNvMs0_NtCsPgWOfPLAv0_13pq_slipstream9handshakeNtB5_6Server12accept_offer",
+          "frame_bytes": 368
+        },
+        {
+          "symbol": "_RNvNtCsPgWOfPLAv0_13pq_slipstream5mlkem6encaps",
+          "frame_bytes": 136
+        },
+        {
+          "symbol": "_RNvNtCsPgWOfPLAv0_13pq_slipstream5mlkem7encrypt",
+          "frame_bytes": 1648
+        },
+        {
+          "symbol": "_RNvNtCsPgWOfPLAv0_13pq_slipstream5mlkem17sample_ntt_vector",
+          "frame_bytes": 128
+        },
+        {
+          "symbol": "_RNvNtCsPgWOfPLAv0_13pq_slipstream5mlkem9add_noise",
+          "frame_bytes": 288
+        },
+        {
+          "symbol": "_RNvMNtNtCsPgWOfPLAv0_13pq_slipstream5mlkem6keccakNtB2_6Sponge6absorb",
+          "frame_bytes": 48
+        },
+        {
+          "symbol": "_RNvNtNtCsPgWOfPLAv0_13pq_slipstream5mlkem6keccak7permute",
+          "frame_bytes": 424
+        }
+      ]
+    },
+    "Channel::seal": {
+      "frame_bytes": 200,
+      "path_subtotal_bytes": 632,
+      "path": [
+        {
+          "symbol": "_RNvMs_NtCsPgWOfPLAv0_13pq_slipstream7trafficNtB4_7Channel4seal",
+          "frame_bytes": 200
+        },
+        {
+          "symbol": "_RNvNtNtCsPgWOfPLAv0_13pq_slipstream10primitives4aead3tag",
+          "frame_bytes": 280
+        },
+        {
+          "symbol": "_RNvNtNtCsPgWOfPLAv0_13pq_slipstream10primitives4aead12chacha_block",
+          "frame_bytes": 152
+        }
+      ]
+    },
+    "Channel::open": {
+      "frame_bytes": 128,
+      "path_subtotal_bytes": 1264,
+      "path": [
+        {
+          "symbol": "_RNvMs_NtCsPgWOfPLAv0_13pq_slipstream7trafficNtB4_7Channel4open",
+          "frame_bytes": 128
+        },
+        {
+          "symbol": "_RNvNtNtCsPgWOfPLAv0_13pq_slipstream10primitives4hash10hmac_parts",
+          "frame_bytes": 752
+        },
+        {
+          "symbol": "_RNvMs_NtNtCsPgWOfPLAv0_13pq_slipstream10primitives4hashNtB4_6Sha2568finalize",
+          "frame_bytes": 32
+        },
+        {
+          "symbol": "_RNvMs_NtNtCsPgWOfPLAv0_13pq_slipstream10primitives4hashNtB4_6Sha2568compress",
+          "frame_bytes": 352
+        }
+      ]
+    }
+  },
+  "calls_outside_assembly": [
+    "_RNvNtCs8byrXp4p6hM_4core6option13unwrap_failed",
+    "_RNvNtCs8byrXp4p6hM_4core9panicking18panic_bounds_check",
+    "_RNvNtNtCs8byrXp4p6hM_4core5slice5index16slice_index_fail",
+    "__aeabi_llsl",
+    "__aeabi_llsr",
+    "__aeabi_lmul",
+    "__aeabi_memclr",
+    "__aeabi_memclr4",
+    "__aeabi_memclr8",
+    "__aeabi_memcpy",
+    "__aeabi_memcpy4",
+    "__aeabi_memcpy8",
+    "__aeabi_uidiv",
+    "memcmp"
+  ]
+}

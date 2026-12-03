@@ -1,0 +1,141 @@
+{
+  "trace_seed": 120320261,
+  "bootstrap_seed": 120320262,
+  "replicates": 128,
+  "wake_replicates": 48,
+  "bootstrap_draws": 999,
+  "mtus": [
+    64,
+    128,
+    256
+  ],
+  "deadlines": [
+    192,
+    256
+  ],
+  "completion_floor": 0.9,
+  "clock": "Both directional channel states advance every scheduled slot.",
+  "burst": 8,
+  "control_attempts": 8,
+  "budget_slots": 256,
+  "repair_rows": 64,
+  "fixed_rows": 4,
+  "cryptography": "X25519 + ML-KEM-512, identical authentication and datagram shape across policies",
+  "support_mean_family": "36 two-sided Bonferroni Gaussian intervals on paired mean contrasts",
+  "directional_family": "Holm correction for the directional sign tests, tracked separately",
+  "cells": {
+    "clean": [
+      "clean",
+      0,
+      "normal"
+    ],
+    "iid05": [
+      "iid05",
+      0,
+      "normal"
+    ],
+    "iid20": [
+      "iid20",
+      0,
+      "normal"
+    ],
+    "iid40": [
+      "iid40",
+      0,
+      "normal"
+    ],
+    "iid50": [
+      "iid50",
+      0,
+      "normal"
+    ],
+    "asymmetric_up": [
+      "asym35-10",
+      0,
+      "normal"
+    ],
+    "asymmetric_down": [
+      "asym10-35",
+      0,
+      "normal"
+    ],
+    "ge10_long": [
+      "ge10_long",
+      0,
+      "normal"
+    ],
+    "ge45_long": [
+      "ge45_long",
+      0,
+      "normal"
+    ],
+    "iid10": [
+      "iid10",
+      0,
+      "normal"
+    ],
+    "iid30": [
+      "iid30",
+      0,
+      "normal"
+    ],
+    "ge30_short": [
+      "ge30_short",
+      0,
+      "normal"
+    ],
+    "ge30_long": [
+      "ge30_long",
+      0,
+      "normal"
+    ],
+    "iid30_bitmap": [
+      "iid30",
+      72,
+      "normal"
+    ],
+    "ge30_long_bitmap": [
+      "ge30_long",
+      72,
+      "normal"
+    ],
+    "iid30_all_feedback": [
+      "iid30",
+      72,
+      "all_feedback"
+    ],
+    "reverse": [
+      "reverse",
+      0,
+      "normal"
+    ],
+    "no_done": [
+      "clean",
+      0,
+      "no_done"
+    ]
+  },
+  "policies": [
+    "retained",
+    "xor",
+    "fixed",
+    "rateless"
+  ],
+  "wake_arms": [
+    "fresh",
+    "wide",
+    "compact",
+    "coded_resume",
+    "compact8"
+  ],
+  "frontier_regime_pairs": [
+    [
+      "iid30",
+      "iid30_bitmap"
+    ],
+    [
+      "ge30_long",
+      "ge30_long_bitmap"
+    ]
+  ]
+}

@@ -1,0 +1,10 @@
+[workspace]
+members = ["rust_core", "c11_ffi"]
+resolver = "2"
+
+[profile.release]
+panic = "abort"
+codegen-units = 1
+
+[profile.dev]
+panic = "abort"

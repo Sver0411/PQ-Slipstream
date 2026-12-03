@@ -1,0 +1,7 @@
+mtu,profile,data_records,payload_bytes_each,epoch_changes,epoch_receipts,epoch_receipt_bytes,traffic_wire_bytes,epochs_used,max_records_per_epoch
+64,PQ-Slipstream,256,24,3,3,63,13631,4,64
+64,Slipstream-NoRatchet,256,24,0,0,0,13568,1,256
+128,PQ-Slipstream,256,24,3,3,63,13631,4,64
+128,Slipstream-NoRatchet,256,24,0,0,0,13568,1,256
+256,PQ-Slipstream,256,24,3,3,63,13631,4,64
+256,Slipstream-NoRatchet,256,24,0,0,0,13568,1,256

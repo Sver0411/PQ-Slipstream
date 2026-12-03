@@ -1,0 +1,2 @@
+trials,puzzle_free_retry_bytes,authenticated_retry_bytes,blocked_baseline,forged_candidate_rejected,candidate_legitimate,candidate_wrong_source_rejected,extra_server_hmac_per_addressed_hello,extra_client_hmac_per_candidate
+256,41,57,256,256,256,256,1,1

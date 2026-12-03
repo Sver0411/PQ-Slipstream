@@ -1,0 +1,12 @@
+[package]
+name = "pq-slipstream"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[features]
+# Benchmark control for the full 2x2 expanded ML-KEM matrix.
+materialized-matrix = []
+
+# Diagnostic API, excluded from consumer builds.
+timing-probes = []

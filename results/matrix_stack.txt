@@ -1,0 +1,42 @@
+streaming matrix
+resident Rust bytes guard=40 client=3816 server=2144
+C storage bytes guard=48 client=4096 server=2304
+empty callback stack watermark=0 bytes
+MTU 64 complete C handshake stack watermark=3584 bytes
+MTU 128 complete C handshake stack watermark=3584 bytes
+MTU 256 complete C handshake stack watermark=3584 bytes
+MTU 64 coded C handshake stack watermark=3632 bytes
+MTU 128 coded C handshake stack watermark=3632 bytes
+MTU 256 coded C handshake stack watermark=3632 bytes
+ranked C11 allocation gate: 0 allocations, positive control detected
+ranked C11 endpoint refinement passed at 64, 128 and 256 B
+MTU 64 client stack watermark init=3504 exchange=3480 rejected=272 bytes
+MTU 64 server stack watermark init=1840 exchange=3112 rejected=1664 bytes
+MTU 64 guard stack watermark init=16 exchange=1392 rejected=90 bytes
+MTU 128 client stack watermark init=3504 exchange=3480 rejected=272 bytes
+MTU 128 server stack watermark init=1840 exchange=3112 rejected=1664 bytes
+MTU 128 guard stack watermark init=16 exchange=1392 rejected=90 bytes
+MTU 256 client stack watermark init=3504 exchange=3480 rejected=272 bytes
+MTU 256 server stack watermark init=1840 exchange=3112 rejected=1664 bytes
+MTU 256 guard stack watermark init=16 exchange=1392 rejected=90 bytes
+materialized matrix
+resident Rust bytes guard=40 client=3816 server=2144
+C storage bytes guard=48 client=4096 server=2304
+empty callback stack watermark=0 bytes
+MTU 64 complete C handshake stack watermark=5736 bytes
+MTU 128 complete C handshake stack watermark=5736 bytes
+MTU 256 complete C handshake stack watermark=5736 bytes
+MTU 64 coded C handshake stack watermark=5784 bytes
+MTU 128 coded C handshake stack watermark=5784 bytes
+MTU 256 coded C handshake stack watermark=5784 bytes
+ranked C11 allocation gate: 0 allocations, positive control detected
+ranked C11 endpoint refinement passed at 64, 128 and 256 B
+MTU 64 client stack watermark init=3504 exchange=5656 rejected=272 bytes
+MTU 64 server stack watermark init=1840 exchange=5288 rejected=1664 bytes
+MTU 64 guard stack watermark init=16 exchange=1392 rejected=90 bytes
+MTU 128 client stack watermark init=3504 exchange=5656 rejected=272 bytes
+MTU 128 server stack watermark init=1840 exchange=5288 rejected=1664 bytes
+MTU 128 guard stack watermark init=16 exchange=1392 rejected=90 bytes
+MTU 256 client stack watermark init=3504 exchange=5656 rejected=272 bytes
+MTU 256 server stack watermark init=1840 exchange=5288 rejected=1664 bytes
+MTU 256 guard stack watermark init=16 exchange=1392 rejected=90 bytes

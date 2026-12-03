@@ -1,0 +1,335 @@
+{
+  "target": "ESP32-C3",
+  "idf": "5.4.4",
+  "rust_target": "riscv32imc-unknown-none-elf",
+  "board_executed": false,
+  "rustc": "rustc 1.98.0 (88d9e12ae 2026-08-18)",
+  "cross_gcc": "riscv32-esp-elf-gcc (crosstool-NG esp-14.2.0_20260121) 14.2.0",
+  "rust_sysroot": "matching rustdoc core sources with omitted unused core::io, empty doc includes and metadata-only compiler_builtins",
+  "rust_archive_bytes": 1353002,
+  "binary_bytes": 211072,
+  "binary_sha256": "8d95fa76de27ec090eeeb718f24a413eeb66e1ab1d1caf8646fd43eb95186c23",
+  "elf_sha256": "cd26e7462e346893fd0f52518ac12dce35ca228ecea9e8a0e1d8711d9cdc3e0a",
+  "linked_sections_bytes": {
+    ".rtc.text": 0,
+    ".rtc.force_fast": 0,
+    ".rtc_noinit": 0,
+    ".rtc.force_slow": 28,
+    ".rtc_reserved": 24,
+    ".iram0.text": 44548,
+    ".dram0.dummy": 45056,
+    ".dram0.data": 5116,
+    ".noinit": 0,
+    ".dram0.bss": 11056,
+    ".flash.text": 130778,
+    ".flash_rodata_dummy": 131072,
+    ".flash.appdesc": 256,
+    ".flash.rodata": 30232,
+    ".eh_frame_hdr": 0,
+    ".eh_frame": 0,
+    ".flash.tdata": 0,
+    ".iram0.text_end": 508,
+    ".iram0.data": 0,
+    ".iram0.bss": 0,
+    ".dram0.heap_start": 0,
+    ".comment": 91,
+    ".stack_sizes": 437,
+    ".riscv.attributes": 113
+  },
+  "consumer_object_sections_bytes": {
+    "text": 1486,
+    "data": 0,
+    "bss": 7552
+  },
+  "configured_main_task_stack": 12288,
+  "c_gcc_stack_frames": {
+    "pqs_consumer_run": 80,
+    "app_main": 16
+  },
+  "static_direct_stack_subtotals": {
+    "guard_challenge": {
+      "subtotal": 1104,
+      "path": [
+        {
+          "symbol": "pqs_challenge",
+          "bytes": 64
+        },
+        {
+          "symbol": "<pq_slipstream::wire::Guard>::challenge",
+          "bytes": 144
+        },
+        {
+          "symbol": "pq_slipstream::primitives::hash::hmac_parts",
+          "bytes": 480
+        },
+        {
+          "symbol": "<pq_slipstream::primitives::hash::Sha256>::finalize",
+          "bytes": 64
+        },
+        {
+          "symbol": "<pq_slipstream::primitives::hash::Sha256>::compress",
+          "bytes": 352
+        },
+        {
+          "symbol": "memset",
+          "bytes": null
+        }
+      ]
+    },
+    "guard_admit": {
+      "subtotal": 1584,
+      "path": [
+        {
+          "symbol": "pqs_admit",
+          "bytes": 32
+        },
+        {
+          "symbol": "<pq_slipstream::handshake::Server>::admit",
+          "bytes": 192
+        },
+        {
+          "symbol": "<pq_slipstream::wire::Guard>::verify",
+          "bytes": 288
+        },
+        {
+          "symbol": "<pq_slipstream::wire::Admission>::derive",
+          "bytes": 176
+        },
+        {
+          "symbol": "pq_slipstream::primitives::hash::hmac_parts",
+          "bytes": 480
+        },
+        {
+          "symbol": "<pq_slipstream::primitives::hash::Sha256>::finalize",
+          "bytes": 64
+        },
+        {
+          "symbol": "<pq_slipstream::primitives::hash::Sha256>::compress",
+          "bytes": 352
+        },
+        {
+          "symbol": "memset",
+          "bytes": null
+        }
+      ]
+    },
+    "client_ffi_worst_branch": {
+      "subtotal": 3488,
+      "path": [
+        {
+          "symbol": "pqs_client_step",
+          "bytes": 160
+        },
+        {
+          "symbol": "<pq_slipstream::handshake::Client>::accept_reply",
+          "bytes": 384
+        },
+        {
+          "symbol": "pq_slipstream::mlkem::decaps",
+          "bytes": 560
+        },
+        {
+          "symbol": "pq_slipstream::mlkem::encrypt",
+          "bytes": 1600
+        },
+        {
+          "symbol": "pq_slipstream::mlkem::sample_ntt_vector",
+          "bytes": 64
+        },
+        {
+          "symbol": "pq_slipstream::mlkem::add_noise",
+          "bytes": 288
+        },
+        {
+          "symbol": "<pq_slipstream::mlkem::keccak::Sponge>::absorb",
+          "bytes": 32
+        },
+        {
+          "symbol": "pq_slipstream::mlkem::keccak::permute",
+          "bytes": 400
+        },
+        {
+          "symbol": "memcpy",
+          "bytes": null
+        }
+      ]
+    },
+    "server_ffi_worst_branch": {
+      "subtotal": 3008,
+      "path": [
+        {
+          "symbol": "pqs_server_step",
+          "bytes": 96
+        },
+        {
+          "symbol": "<pq_slipstream::handshake::Server>::accept_offer",
+          "bytes": 304
+        },
+        {
+          "symbol": "<pq_slipstream::handshake::Server>::accept_offer::{closure#1}",
+          "bytes": 96
+        },
+        {
+          "symbol": "pq_slipstream::mlkem::encaps",
+          "bytes": 128
+        },
+        {
+          "symbol": "pq_slipstream::mlkem::encrypt",
+          "bytes": 1600
+        },
+        {
+          "symbol": "pq_slipstream::mlkem::sample_ntt_vector",
+          "bytes": 64
+        },
+        {
+          "symbol": "pq_slipstream::mlkem::add_noise",
+          "bytes": 288
+        },
+        {
+          "symbol": "<pq_slipstream::mlkem::keccak::Sponge>::absorb",
+          "bytes": 32
+        },
+        {
+          "symbol": "pq_slipstream::mlkem::keccak::permute",
+          "bytes": 400
+        },
+        {
+          "symbol": "memcpy",
+          "bytes": null
+        }
+      ]
+    },
+    "mlkem_decaps": {
+      "subtotal": 2944,
+      "path": [
+        {
+          "symbol": "pq_slipstream::mlkem::decaps",
+          "bytes": 560
+        },
+        {
+          "symbol": "pq_slipstream::mlkem::encrypt",
+          "bytes": 1600
+        },
+        {
+          "symbol": "pq_slipstream::mlkem::sample_ntt_vector",
+          "bytes": 64
+        },
+        {
+          "symbol": "pq_slipstream::mlkem::add_noise",
+          "bytes": 288
+        },
+        {
+          "symbol": "<pq_slipstream::mlkem::keccak::Sponge>::absorb",
+          "bytes": 32
+        },
+        {
+          "symbol": "pq_slipstream::mlkem::keccak::permute",
+          "bytes": 400
+        },
+        {
+          "symbol": "memcpy",
+          "bytes": null
+        }
+      ]
+    },
+    "mlkem_encrypt": {
+      "subtotal": 2384,
+      "path": [
+        {
+          "symbol": "pq_slipstream::mlkem::encrypt",
+          "bytes": 1600
+        },
+        {
+          "symbol": "pq_slipstream::mlkem::sample_ntt_vector",
+          "bytes": 64
+        },
+        {
+          "symbol": "pq_slipstream::mlkem::add_noise",
+          "bytes": 288
+        },
+        {
+          "symbol": "<pq_slipstream::mlkem::keccak::Sponge>::absorb",
+          "bytes": 32
+        },
+        {
+          "symbol": "pq_slipstream::mlkem::keccak::permute",
+          "bytes": 400
+        },
+        {
+          "symbol": "memcpy",
+          "bytes": null
+        }
+      ]
+    },
+    "main_task": {
+      "subtotal": 3584,
+      "path": [
+        {
+          "symbol": "app_main",
+          "bytes": 16
+        },
+        {
+          "symbol": "pqs_consumer_run",
+          "bytes": 80
+        },
+        {
+          "symbol": "pqs_client_step",
+          "bytes": 160
+        },
+        {
+          "symbol": "<pq_slipstream::handshake::Client>::accept_reply",
+          "bytes": 384
+        },
+        {
+          "symbol": "pq_slipstream::mlkem::decaps",
+          "bytes": 560
+        },
+        {
+          "symbol": "pq_slipstream::mlkem::encrypt",
+          "bytes": 1600
+        },
+        {
+          "symbol": "pq_slipstream::mlkem::sample_ntt_vector",
+          "bytes": 64
+        },
+        {
+          "symbol": "pq_slipstream::mlkem::add_noise",
+          "bytes": 288
+        },
+        {
+          "symbol": "<pq_slipstream::mlkem::keccak::Sponge>::absorb",
+          "bytes": 32
+        },
+        {
+          "symbol": "pq_slipstream::mlkem::keccak::permute",
+          "bytes": 400
+        },
+        {
+          "symbol": "memcpy",
+          "bytes": null
+        }
+      ]
+    }
+  },
+  "reached_functions_without_frame_metadata": [
+    "memset",
+    "memcpy",
+    "memmove",
+    "memcmp",
+    "core::panicking::panic_const::panic_const_rem_by_zero",
+    "core::panicking::panic_bounds_check",
+    "core::panicking::panic",
+    "core::panicking::panic_fmt",
+    "core::option::unwrap_failed",
+    "core::slice::index::slice_index_fail"
+  ],
+  "stack_scope": "Static sums of priced frames along direct linked calls, including potential tail transfers. C and ROM helpers without metadata, indirect calls, scheduler and interrupt headroom require separate board evidence.",
+  "map_sha256": "ff015ce4e7a6fc69d3d2e1e6e4a06e0224a7e6db5b3d397d4a01270ea5806503",
+  "linked_disassembly_sha256": "51af734f096e73643e7c9ee8c294864de5f89304410907fde598f6f2104ba8e0",
+  "sdk_revision": "296b6eab9445fd720e71aecab961e2d3fbca9944",
+  "sdk_tools": {
+    "cmake": "cmake version 3.30.2",
+    "ninja": "1.12.1",
+    "python": "Python 3.13.12"
+  }
+}

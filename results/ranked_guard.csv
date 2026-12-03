@@ -1,0 +1,3 @@
+puzzles,background_hellos,background_bytes,retry_bytes,bad_cookies,bad_psks,service_hellos,client_checks,exhausted,legitimate_completions,expired_slots,partial_credentialed,cross_peer_rejections,queue_drops
+false,10000,640000,410000,10000,32,3,3,0,2,3,1,3,2000
+true,10000,640000,410000,10000,32,3,67,1,2,2,0,2,2000

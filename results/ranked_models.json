@@ -1,0 +1,100 @@
+{
+  "pool": {
+    "states": 25326,
+    "transitions": 601551,
+    "max_occupied": 2,
+    "slots": 2,
+    "principals": 3,
+    "buckets": 2,
+    "repairs_per_peer": 2,
+    "queue_limit": 2,
+    "max_client_checks": 64
+  },
+  "mutants": {
+    "early_turn": "detected",
+    "early_ack": "detected",
+    "early_reply": "detected",
+    "early_slot": "detected",
+    "implicit_turn": "detected"
+  },
+  "lossy_feedback": [
+    {
+      "policy": "retained",
+      "channel": "iid",
+      "suppressed_first_rounds": 0,
+      "completion": "3841943/5000000",
+      "packets": "325873/62500",
+      "bytes": "131756079/500000"
+    },
+    {
+      "policy": "retained",
+      "channel": "iid",
+      "suppressed_first_rounds": 2,
+      "completion": "62083/100000",
+      "packets": "62169/10000",
+      "bytes": "1580117/5000"
+    },
+    {
+      "policy": "retained",
+      "channel": "ge",
+      "suppressed_first_rounds": 0,
+      "completion": "4186853/5378240",
+      "packets": "966101/192080",
+      "bytes": "98011269/384160"
+    },
+    {
+      "policy": "retained",
+      "channel": "ge",
+      "suppressed_first_rounds": 2,
+      "completion": "352979/537824",
+      "packets": "167067/27440",
+      "bytes": "29790751/96040"
+    },
+    {
+      "policy": "rateless",
+      "channel": "iid",
+      "suppressed_first_rounds": 0,
+      "completion": "7100443/10000000",
+      "packets": "5336419/1000000",
+      "bytes": "135699207/500000"
+    },
+    {
+      "policy": "rateless",
+      "channel": "iid",
+      "suppressed_first_rounds": 2,
+      "completion": "62083/100000",
+      "packets": "62169/10000",
+      "bytes": "1580117/5000"
+    },
+    {
+      "policy": "rateless",
+      "channel": "ge",
+      "suppressed_first_rounds": 0,
+      "completion": "7952263/10756480",
+      "packets": "3946079/768320",
+      "bytes": "20118321/76832"
+    },
+    {
+      "policy": "rateless",
+      "channel": "ge",
+      "suppressed_first_rounds": 2,
+      "completion": "352979/537824",
+      "packets": "167067/27440",
+      "bytes": "29790751/96040"
+    }
+  ],
+  "ranked_endpoint_controls": {
+    "states": 12,
+    "accepted_inputs": 58,
+    "rejected_inputs": 422,
+    "refinement": [
+      "Rust ranked unit tests",
+      "C11 ranked refinement fixture"
+    ]
+  },
+  "uniform_binary_rows_overhead_at_q1": {
+    "4": 1.542857142857143,
+    "10": 1.6057182718907461,
+    "31": 1.6066951519496304
+  }
+}

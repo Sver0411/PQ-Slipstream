@@ -1,0 +1,8 @@
+probe,n_per_class,batch,mean0_ns,mean1_ns,welch_t,decision
+leaky_early_exit_first_last,5000,16,1.948,225.977,-147.7746,signal
+ct_eq_first_last,5000,32,11.207,11.000,1.0619,below_threshold
+hmac_fixed_random_key,5000,8,1978.165,1984.597,-0.6684,below_threshold
+x25519_fixed_random_scalar,5000,1,114098.819,114534.467,-0.6694,below_threshold
+aead_seal_fixed_random_key,5000,8,406.474,407.518,-0.2899,below_threshold
+mlkem_valid_invalid,5000,1,39847.627,39414.759,0.5437,below_threshold
+mlkem_invalid_first_last,5000,1,38176.516,38067.309,0.0518,below_threshold

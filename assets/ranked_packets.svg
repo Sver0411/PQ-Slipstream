@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="608" viewBox="0 0 840 608">
+<title>Authenticated recovery under loss</title><desc>64 B MTU · 128 paired traces per regime · 256-slot budget</desc>
+<rect width="840" height="608" fill="#f4f6f3"/>
+<text x="32" y="40" font-family="sans-serif" font-size="23" font-weight="bold" fill="#122724">Authenticated recovery under loss</text>
+<text x="32" y="64" font-family="sans-serif" font-size="14" fill="#395752">64 B MTU · 128 paired traces per regime · 256-slot budget</text>
+<text x="32" y="110" font-family="sans-serif" font-size="14" fill="#122724">IID 30% · retained</text>
+<rect x="250" y="95" width="262.895" height="20" fill="#486d62"/>
+<text x="522.895" y="110" font-family="sans-serif" font-size="13" fill="#122724">125.2 packets</text>
+<text x="32" y="141" font-family="sans-serif" font-size="14" fill="#122724">IID 30% · xor</text>
+<rect x="250" y="126" width="264.223" height="20" fill="#6789a0"/>
+<text x="524.223" y="141" font-family="sans-serif" font-size="13" fill="#122724">125.9 packets</text>
+<text x="32" y="172" font-family="sans-serif" font-size="14" fill="#122724">IID 30% · fixed</text>
+<rect x="250" y="157" width="259.926" height="20" fill="#98734c"/>
+<text x="519.926" y="172" font-family="sans-serif" font-size="13" fill="#122724">123.8 packets</text>
+<text x="32" y="203" font-family="sans-serif" font-size="14" fill="#122724">IID 30% · rateless</text>
+<rect x="250" y="188" width="272.161" height="20" fill="#167465"/>
+<text x="532.161" y="203" font-family="sans-serif" font-size="13" fill="#122724">129.6 packets</text>
+<text x="32" y="234" font-family="sans-serif" font-size="14" fill="#122724">IID 30% + blackout · retained</text>
+<rect x="250" y="219" width="400.000" height="20" fill="#486d62"/>
+<text x="660.000" y="234" font-family="sans-serif" font-size="13" fill="#122724">190.5 packets</text>
+<text x="32" y="265" font-family="sans-serif" font-size="14" fill="#122724">IID 30% + blackout · xor</text>
+<rect x="250" y="250" width="370.841" height="20" fill="#6789a0"/>
+<text x="630.841" y="265" font-family="sans-serif" font-size="13" fill="#122724">176.7 packets</text>
+<text x="32" y="296" font-family="sans-serif" font-size="14" fill="#122724">IID 30% + blackout · fixed</text>
+<rect x="250" y="281" width="364.428" height="20" fill="#98734c"/>
+<text x="624.428" y="296" font-family="sans-serif" font-size="13" fill="#122724">173.6 packets</text>
+<text x="32" y="327" font-family="sans-serif" font-size="14" fill="#122724">IID 30% + blackout · rateless</text>
+<rect x="250" y="312" width="280.738" height="20" fill="#167465"/>
+<text x="540.738" y="327" font-family="sans-serif" font-size="13" fill="#122724">133.7 packets</text>
+<text x="32" y="358" font-family="sans-serif" font-size="14" fill="#122724">Long burst · retained</text>
+<rect x="250" y="343" width="223.698" height="20" fill="#486d62"/>
+<text x="483.698" y="358" font-family="sans-serif" font-size="13" fill="#122724">106.6 packets</text>
+<text x="32" y="389" font-family="sans-serif" font-size="14" fill="#122724">Long burst · xor</text>
+<rect x="250" y="374" width="218.631" height="20" fill="#6789a0"/>
+<text x="478.631" y="389" font-family="sans-serif" font-size="13" fill="#122724">104.1 packets</text>
+<text x="32" y="420" font-family="sans-serif" font-size="14" fill="#122724">Long burst · fixed</text>
+<rect x="250" y="405" width="221.763" height="20" fill="#98734c"/>
+<text x="481.763" y="420" font-family="sans-serif" font-size="13" fill="#122724">105.6 packets</text>
+<text x="32" y="451" font-family="sans-serif" font-size="14" fill="#122724">Long burst · rateless</text>
+<rect x="250" y="436" width="222.796" height="20" fill="#167465"/>
+<text x="482.796" y="451" font-family="sans-serif" font-size="13" fill="#122724">106.1 packets</text>
+<text x="32" y="482" font-family="sans-serif" font-size="14" fill="#122724">Long burst + blackout · retained</text>
+<rect x="250" y="467" width="291.775" height="20" fill="#486d62"/>
+<text x="551.775" y="482" font-family="sans-serif" font-size="13" fill="#122724">139.0 packets</text>
+<text x="32" y="513" font-family="sans-serif" font-size="14" fill="#122724">Long burst + blackout · xor</text>
+<rect x="250" y="498" width="284.215" height="20" fill="#6789a0"/>
+<text x="544.215" y="513" font-family="sans-serif" font-size="13" fill="#122724">135.4 packets</text>
+<text x="32" y="544" font-family="sans-serif" font-size="14" fill="#122724">Long burst + blackout · fixed</text>
+<rect x="250" y="529" width="269.422" height="20" fill="#98734c"/>
+<text x="529.422" y="544" font-family="sans-serif" font-size="13" fill="#122724">128.3 packets</text>
+<text x="32" y="575" font-family="sans-serif" font-size="14" fill="#122724">Long burst + blackout · rateless</text>
+<rect x="250" y="560" width="237.474" height="20" fill="#167465"/>
+<text x="497.474" y="575" font-family="sans-serif" font-size="13" fill="#122724">113.1 packets</text>
+</svg>

@@ -1,0 +1,24 @@
+{
+  "target": "thumbv6m-none-eabi",
+  "board_memory_map": "STM32F072RB",
+  "linked": true,
+  "board_executed": false,
+  "flash_load_bytes": 36100,
+  "bss_bytes": 7584,
+  "data_bytes": 0,
+  "stack_region_bytes": 8800,
+  "reserved_ram_bytes": 16384,
+  "rust_optimization": "s",
+  "c_optimization": "O2",
+  "elf_sha256": "0fc259234f8889fc7b003b787c45633583b844aeed4c0f58f72ce6e5a22fcefe",
+  "map_sha256": "632737dc0ac69910bdadf9d06ed1f8ce99b50878c020899c0096081049e38de4",
+  "helpers_sha256": "7e7a6a14fc41079a4862f220b51b739c3acb66edf29829f7e452104e23112f26",
+  "linked_disassembly_sha256": "a62e85319dc34d0640e05cbb5937012fc18e1d7b59ef08bb3ff1a0e78fcc7013",
+  "rust_sysroot": "matching rustdoc core sources with omitted unused core::io, empty doc includes and metadata-only compiler_builtins",
+  "sysroot_sha256": {
+    "libcompiler_builtins.rlib": "cd2db9f80fb44949e580e4fe01656afc4d3978966df617a4c9730b8d30492669",
+    "libcore.rlib": "5a0cc311d79d92ce4bfd060aae6e3c4f336127c28a12d8f3a05672f5945ba078"
+  },
+  "rustc": "rustc 1.98.0 (88d9e12ae 2026-08-18)",
+  "cc": "Apple clang version 17.0.0 (clang-1700.0.13.5)"
+}

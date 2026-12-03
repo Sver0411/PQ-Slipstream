@@ -1,0 +1,388 @@
+{
+  "host": "macOS-15.7.7-arm64-arm-64bit-Mach-O",
+  "python": "3.14.7",
+  "checks": [
+    {
+      "name": "dependency-graph",
+      "returncode": 0,
+      "seconds": 0.178
+    },
+    {
+      "name": "format",
+      "returncode": 0,
+      "seconds": 0.124
+    },
+    {
+      "name": "core-lints",
+      "returncode": 0,
+      "seconds": 0.12
+    },
+    {
+      "name": "timing-lints",
+      "returncode": 0,
+      "seconds": 0.054
+    },
+    {
+      "name": "ffi-lints",
+      "returncode": 0,
+      "seconds": 0.362
+    },
+    {
+      "name": "debug-tests",
+      "returncode": 0,
+      "seconds": 1.705
+    },
+    {
+      "name": "release-tests",
+      "returncode": 0,
+      "seconds": 2.518
+    },
+    {
+      "name": "openssl-primitives",
+      "returncode": 0,
+      "seconds": 1.802
+    },
+    {
+      "name": "openssl-mlkem",
+      "returncode": 0,
+      "seconds": 1.007
+    },
+    {
+      "name": "reachability-and-bounds",
+      "returncode": 0,
+      "seconds": 0.557
+    },
+    {
+      "name": "ranked-models",
+      "returncode": 0,
+      "seconds": 1.13
+    },
+    {
+      "name": "ffi-and-matrix-stack",
+      "returncode": 0,
+      "seconds": 8.635
+    },
+    {
+      "name": "multi-peer-guard",
+      "returncode": 0,
+      "seconds": 0.295
+    },
+    {
+      "name": "repair-spectrum",
+      "returncode": 0,
+      "seconds": 1.539
+    },
+    {
+      "name": "filesystem-crash-replay",
+      "returncode": 0,
+      "seconds": 2.948
+    },
+    {
+      "name": "adversarial-traces",
+      "returncode": 0,
+      "seconds": 16.134
+    },
+    {
+      "name": "link-experiments",
+      "returncode": 0,
+      "seconds": 3.143
+    },
+    {
+      "name": "compiled-link-conformance",
+      "returncode": 0,
+      "seconds": 1.264
+    },
+    {
+      "name": "ranked-held-out-replay",
+      "returncode": 0,
+      "seconds": 19.667
+    },
+    {
+      "name": "esp32c3-offline-link",
+      "returncode": 0,
+      "seconds": 0.071
+    },
+    {
+      "name": "timing-binary",
+      "returncode": 0,
+      "seconds": 2.996
+    },
+    {
+      "name": "host-welch",
+      "returncode": 0,
+      "seconds": 8.667
+    },
+    {
+      "name": "welch-and-linked-review",
+      "returncode": 0,
+      "seconds": 1.491
+    }
+  ],
+  "rustc": "rustc 1.98.0 (88d9e12ae 2026-08-18)",
+  "openssl": "OpenSSL 3.6.3 9 Jun 2026 (Library: OpenSSL 3.6.3 9 Jun 2026)",
+  "models": {
+    "admission": {
+      "candidate_opens": 4896,
+      "valid_opens": 12
+    },
+    "fragments": {
+      "authentic_matches": 12,
+      "spliced_frames": 62400
+    },
+    "handshake": {
+      "64": {
+        "edges_including_stutter": 2241,
+        "live_states": 16,
+        "offer_fragments": 31,
+        "reply_fragments": 31,
+        "states": 791
+      },
+      "128": {
+        "edges_including_stutter": 765,
+        "live_states": 16,
+        "offer_fragments": 10,
+        "reply_fragments": 9,
+        "states": 271
+      },
+      "256": {
+        "edges_including_stutter": 405,
+        "live_states": 16,
+        "offer_fragments": 4,
+        "reply_fragments": 4,
+        "states": 143
+      }
+    },
+    "traffic": {
+      "accepted_records": 10760,
+      "authenticated_promotions": 3220,
+      "duplicate_rejections": 10388,
+      "enabled_transitions": 18167,
+      "epochs": 3,
+      "honest_delivery_attempts": 40196,
+      "invalid_packet_checks": 15048,
+      "max_lag": 1,
+      "outside_window_rejections": 1696,
+      "receipt_attempts": 9806,
+      "replay_mutant_detected": 1,
+      "retired_epoch_rejections": 18200,
+      "seen_outside_window_rejections": 848,
+      "sequences_per_epoch": 4,
+      "states": 5572,
+      "unseen_outside_window_rejections": 848,
+      "window_width": 3
+    },
+    "transcript": {
+      "control_candidates": 72,
+      "finish_candidates": 108,
+      "matching_transcripts": 1
+    }
+  },
+  "stack": [
+    "streaming matrix",
+    "resident Rust bytes guard=40 client=3816 server=2144",
+    "C storage bytes guard=48 client=4096 server=2304",
+    "empty callback stack watermark=0 bytes",
+    "MTU 64 complete C handshake stack watermark=3584 bytes",
+    "MTU 128 complete C handshake stack watermark=3584 bytes",
+    "MTU 256 complete C handshake stack watermark=3584 bytes",
+    "MTU 64 coded C handshake stack watermark=3632 bytes",
+    "MTU 128 coded C handshake stack watermark=3632 bytes",
+    "MTU 256 coded C handshake stack watermark=3632 bytes",
+    "materialized matrix",
+    "resident Rust bytes guard=40 client=3816 server=2144",
+    "C storage bytes guard=48 client=4096 server=2304",
+    "empty callback stack watermark=0 bytes",
+    "MTU 64 complete C handshake stack watermark=5592 bytes",
+    "MTU 128 complete C handshake stack watermark=5592 bytes",
+    "MTU 256 complete C handshake stack watermark=5592 bytes",
+    "MTU 64 coded C handshake stack watermark=5640 bytes",
+    "MTU 128 coded C handshake stack watermark=5640 bytes",
+    "MTU 256 coded C handshake stack watermark=5640 bytes"
+  ],
+  "compiled_traces": [
+    "compiled guard: 10000 HELLO, 640000 bytes in, 410000 out; 10000 invalid OPEN, zero admissions",
+    "20001 completed hybrid handshake traces, 0 heap allocations, 0 invariant failures"
+  ],
+  "embedded": {
+    "availability": "local ESP-IDF toolchain unavailable"
+  },
+  "timing": {
+    "capture": "timing-tl9gdq_c",
+    "samples": 170000,
+    "binary_sha256": "9ad4c24465baaf99811eefef75d48b80a58b395239a92ba2b990104291cc2bca",
+    "source_sha256": "c3a5fdf9ec94ef8d82369848f171e9455e48778864e9af7c250b2d1381bb29dc",
+    "crossings": [
+      {
+        "probe": "leaky_early_exit_first_last",
+        "class": "positive",
+        "pairs": 1250,
+        "tail": "raw",
+        "n0": 1250,
+        "n1": 1250,
+        "welch_t": -58.298222,
+        "crossed": true
+      },
+      {
+        "probe": "leaky_early_exit_first_last",
+        "class": "positive",
+        "pairs": 1250,
+        "tail": "pooled_p99",
+        "n0": 1250,
+        "n1": 1231,
+        "welch_t": -2128.308429,
+        "crossed": true
+      },
+      {
+        "probe": "leaky_early_exit_first_last",
+        "class": "positive",
+        "pairs": 2500,
+        "tail": "raw",
+        "n0": 2500,
+        "n1": 2500,
+        "welch_t": -113.463505,
+        "crossed": true
+      },
+      {
+        "probe": "leaky_early_exit_first_last",
+        "class": "positive",
+        "pairs": 2500,
+        "tail": "pooled_p99",
+        "n0": 2500,
+        "n1": 2461,
+        "welch_t": -2083.963465,
+        "crossed": true
+      },
+      {
+        "probe": "leaky_early_exit_first_last",
+        "class": "positive",
+        "pairs": 5000,
+        "tail": "raw",
+        "n0": 5000,
+        "n1": 5000,
+        "welch_t": -193.158989,
+        "crossed": true
+      },
+      {
+        "probe": "leaky_early_exit_first_last",
+        "class": "positive",
+        "pairs": 5000,
+        "tail": "pooled_p99",
+        "n0": 5000,
+        "n1": 4930,
+        "welch_t": -2758.385216,
+        "crossed": true
+      },
+      {
+        "probe": "mlkem_keygen_full",
+        "class": "public_diagnostic",
+        "pairs": 1250,
+        "tail": "raw",
+        "n0": 1250,
+        "n1": 1250,
+        "welch_t": -9.630307,
+        "crossed": true
+      },
+      {
+        "probe": "mlkem_keygen_full",
+        "class": "public_diagnostic",
+        "pairs": 1250,
+        "tail": "pooled_p99",
+        "n0": 1241,
+        "n1": 1234,
+        "welch_t": -196.749115,
+        "crossed": true
+      },
+      {
+        "probe": "mlkem_keygen_full",
+        "class": "public_diagnostic",
+        "pairs": 2500,
+        "tail": "raw",
+        "n0": 2500,
+        "n1": 2500,
+        "welch_t": -15.944602,
+        "crossed": true
+      },
+      {
+        "probe": "mlkem_keygen_full",
+        "class": "public_diagnostic",
+        "pairs": 2500,
+        "tail": "pooled_p99",
+        "n0": 2479,
+        "n1": 2471,
+        "welch_t": -249.563124,
+        "crossed": true
+      },
+      {
+        "probe": "mlkem_keygen_full",
+        "class": "public_diagnostic",
+        "pairs": 5000,
+        "tail": "raw",
+        "n0": 5000,
+        "n1": 5000,
+        "welch_t": -22.236797,
+        "crossed": true
+      },
+      {
+        "probe": "mlkem_keygen_full",
+        "class": "public_diagnostic",
+        "pairs": 5000,
+        "tail": "pooled_p99",
+        "n0": 4958,
+        "n1": 4944,
+        "welch_t": -288.548067,
+        "crossed": true
+      },
+      {
+        "probe": "mlkem_public_rho",
+        "class": "public_diagnostic",
+        "pairs": 1250,
+        "tail": "raw",
+        "n0": 1250,
+        "n1": 1250,
+        "welch_t": -9.351518,
+        "crossed": true
+      },
+      {
+        "probe": "mlkem_public_rho",
+        "class": "public_diagnostic",
+        "pairs": 1250,
+        "tail": "pooled_p99",
+        "n0": 1243,
+        "n1": 1232,
+        "welch_t": -129.729801,
+        "crossed": true
+      },
+      {
+        "probe": "mlkem_public_rho",
+        "class": "public_diagnostic",
+        "pairs": 2500,
+        "tail": "raw",
+        "n0": 2500,
+        "n1": 2500,
+        "welch_t": -9.821236,
+        "crossed": true
+      },
+      {
+        "probe": "mlkem_public_rho",
+        "class": "public_diagnostic",
+        "pairs": 2500,
+        "tail": "pooled_p99",
+        "n0": 2475,
+        "n1": 2475,
+        "welch_t": -44.426891,
+        "crossed": true
+      },
+      {
+        "probe": "mlkem_public_rho",
+        "class": "public_diagnostic",
+        "pairs": 5000,
+        "tail": "pooled_p99",
+        "n0": 4948,
+        "n1": 4952,
+        "welch_t": -11.782929,
+        "crossed": true
+      }
+    ]
+  },
+  "status": "passed"
+}

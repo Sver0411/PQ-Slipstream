@@ -1,0 +1,125 @@
+{
+  "seed": 20261202,
+  "trials_per_cell": 256,
+  "bootstrap_draws": 2000,
+  "mtus": [
+    64,
+    128,
+    256
+  ],
+  "channels": [
+    "IID-00",
+    "IID-05",
+    "IID-10",
+    "IID-15",
+    "IID-20",
+    "IID-25",
+    "IID-30",
+    "GE"
+  ],
+  "attempt_cap": 6,
+  "serialized_bits_per_second": 38400,
+  "rtt_ms": 100,
+  "no_feedback_timeout_ms": 300,
+  "failure_score_ms": 20000,
+  "ge": {
+    "good_to_bad": 0.05,
+    "bad_to_good": 0.2,
+    "good_loss": 0.02,
+    "bad_loss": 0.8
+  },
+  "admission": {
+    "input_events": 10000,
+    "events_per_second": 1000,
+    "slot_cap": 1,
+    "expiry_seconds": 1,
+    "bucket_seconds": 1
+  },
+  "profiles": [
+    {
+      "name": "PQ-Slipstream",
+      "guard": true,
+      "arq": "selective",
+      "parity": true,
+      "bodies": [
+        832,
+        816
+      ],
+      "ratchet": true
+    },
+    {
+      "name": "WholeFlight-PQ",
+      "guard": false,
+      "arq": "whole",
+      "parity": false,
+      "bodies": [
+        832,
+        816
+      ],
+      "ratchet": true
+    },
+    {
+      "name": "RetainFrag-PQ",
+      "guard": false,
+      "arq": "retain",
+      "parity": false,
+      "bodies": [
+        832,
+        816
+      ],
+      "ratchet": true
+    },
+    {
+      "name": "Classical-X25519",
+      "guard": true,
+      "arq": "selective",
+      "parity": true,
+      "bodies": [
+        32,
+        48
+      ],
+      "ratchet": true
+    },
+    {
+      "name": "PQ-NoCookie-Stateful",
+      "guard": false,
+      "arq": "selective",
+      "parity": true,
+      "bodies": [
+        832,
+        816
+      ],
+      "ratchet": true
+    },
+    {
+      "name": "Slipstream-NoFEC",
+      "guard": true,
+      "arq": "selective",
+      "parity": false,
+      "bodies": [
+        832,
+        816
+      ],
+      "ratchet": true
+    },
+    {
+      "name": "Slipstream-NoRatchet",
+      "guard": true,
+      "arq": "selective",
+      "parity": true,
+      "bodies": [
+        832,
+        816
+      ],
+      "ratchet": false
+    },
+    {
+      "name": "Naive-MAC-Only",
+      "guard": false,
+      "arq": "mac",
+      "parity": false,
+      "bodies": [],
+      "ratchet": false
+    }
+  ]
+}
