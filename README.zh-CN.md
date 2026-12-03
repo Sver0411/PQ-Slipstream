@@ -36,7 +36,7 @@ flowchart LR
     D -->|"4. 掉电安全加密日志"| E["32 次休眠唤醒租约<br/>(省 95.3% 唤醒流量)"]
 ```
 
-![反馈黑障下的握手完成率、对比策略可行性与配对置信区间](assets/ranked_frontier.svg)
+![72 时隙反馈中断下的后量子握手成功率与通信开销](assets/fig_blackout_handshake.png)
 
 ---
 
@@ -54,9 +54,9 @@ flowchart LR
 
 上述反馈黑障场景屏蔽了部分秩反馈、保留飞行完成帧；完整测试网格还覆盖了双向反馈全丢、非对称丢包、突发长丢包和末包丢失，所有对比策略均共享同一套密码学、时钟、MTU 与预算。详见 [完整实验报告](results/EXPERIMENTS.md)。
 
-![128 B MTU 下每次定时唤醒的通信字节对比](assets/wake_bytes.svg)
+![不同 MTU 下每次定时唤醒的链路字节与发包数对比](assets/fig_sleep_wake_bytes.png)
 
-![流式矩阵与展开矩阵的 C11 握手栈内存对比](assets/matrix_stack.svg)
+![零堆分配嵌入式 C11 栈峰值与常驻内存占用](assets/fig_c11_stack_memory.png)
 
 ---
 

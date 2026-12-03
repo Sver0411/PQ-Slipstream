@@ -36,7 +36,7 @@ flowchart LR
     D -->|"4. Encrypted Journal"| E["32-Wake Sleep Lease<br/>(95.3% Fewer Wake Bytes)"]
 ```
 
-![Completion, comparator feasibility, and paired uncertainty under feedback blackout](assets/ranked_frontier.svg)
+![Post-quantum handshake success and traffic cost under 72-slot feedback blackout](assets/fig_blackout_handshake.png)
 
 ---
 
@@ -58,9 +58,9 @@ flowchart LR
 
 The blackout suppresses partial-rank feedback while allowing the distinct flight-completion frame through. The loss grid also covers loss of both kinds of feedback, asymmetric loss, burst loss, and a missing final confirmation. All policies share the same cryptography, directional clock, datagram sizes, and attempt budget. [Experiment results](results/EXPERIMENTS.md)
 
-![Wire bytes per scheduled wake at 128 byte MTU](assets/wake_bytes.svg)
+![Wire bytes and radio packets per scheduled wake across MTUs](assets/fig_sleep_wake_bytes.png)
 
-![Streaming and materialized stack usage for the coded C11 consumer](assets/matrix_stack.svg)
+![Zero-allocation embedded C11 stack and resident RAM footprint](assets/fig_c11_stack_memory.png)
 
 ---
 
